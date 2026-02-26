@@ -1,0 +1,26 @@
+<html>
+    <body>
+        <script>
+            function groupByCategorySum(items) {
+                const result = {};
+                for (const item of items) {
+                    const category = item.category;
+                    const value = item.value;
+                    if (!result[category]) {
+                        result[category] = 0;
+                    }
+                    result[category] += value;
+                }
+                return result;
+            }
+            const data = [
+                { category: 'Деньги', value: 10 },
+                { category: 'Деньги', value: 3 },
+                { category: 'Долги', value: 5 },
+                { category: 'Долги', value: 7 }
+            ];
+            const grouped = groupByCategorySum(data);
+            console.log(grouped);
+        </script>
+    </body>
+</html>

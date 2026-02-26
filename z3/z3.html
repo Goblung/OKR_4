@@ -1,0 +1,17 @@
+<html>
+    <body>
+        <script>
+            function getCitiesString(countries) {
+                const allCities = Object.values(countries).flat();
+                return allCities.join(', ');
+            }
+            const countries = {
+                Россия: ['Москва', 'Сант-Петербург'],
+                США: ['Нью-Йорк', 'Вашингтон'],
+                Япония: ['Токио', 'Хиросима', 'Нагасаки']
+            };
+            const result = getCitiesString(countries);
+            console.log(result);
+        </script>
+    </body>
+</html>
